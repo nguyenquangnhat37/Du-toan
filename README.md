@@ -1,7 +1,6 @@
 Quy trình lập dự toán.
-1.      Xác định: Bộ đơn giá định mức (cấp sẵn); Đơn giá nhân công, ca máy và thông báo giá vật liệu của địa phương.
-2.      Bóc tác khối lượng. Dựa vào bảng khối lượng để áp với công tác phù hợp theo định mức.
-
+Xác định: Bộ đơn giá định mức (cấp sẵn); Đơn giá nhân công, ca máy và thông báo giá vật liệu của địa phương.
+Bóc tác khối lượng. Dựa vào bảng khối lượng để áp với công tác phù hợp theo định mức.
 Xác định giá vật liệu đến hiện trường. Lấy giá theo thông báo giá hoặc báo giá, cộng chi phí vận chuyển (cự ly, phương tiện), bốc xếp, hao hụt nếu có. Thống nhất giá trước hay sau thuế GTGT.
 Xác định đơn giá nhân công và giá ca máy. Theo công bố của tỉnh tại thời điểm lập, đúng vùng và nhóm công tác.
 Áp mã định mức và lập đơn giá chi tiết. Mỗi công tác gắn một mã định mức phù hợp biện pháp thi công. Tính chi phí vật liệu, nhân công, máy = khối lượng × hao phí định mức × giá tương ứng. Công tác chưa có định mức thì phải lập định mức mới hoặc điều chỉnh theo quy định, không tự gán mã.
